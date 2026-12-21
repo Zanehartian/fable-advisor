@@ -139,3 +139,12 @@ touching 3+ files, consult the fable-advisor agent and act on its verdict.
 ## License
 
 MIT
+
+
+## Stability Guarantees
+- `main`: active development, breaking changes can occur
+- Semver tagged releases: intended for production
+## Contributing
+New features must include tests and documentation.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
