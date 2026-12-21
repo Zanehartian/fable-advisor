@@ -148,3 +148,10 @@ MIT
 New features must include tests and documentation.
 ## License
 [![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
+
+
+## Platform Notes
+Behaviour can vary between Linux, macOS and Windows.
+Platform-specific bugs should include OS details in reports.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
