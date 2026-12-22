@@ -155,3 +155,10 @@ Behaviour can vary between Linux, macOS and Windows.
 Platform-specific bugs should include OS details in reports.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## 🐳 Docker
+Images are built automatically by GitHub Actions.
+Pin tag to avoid unexpected breaking updates.
+## 📄 License
+MIT
